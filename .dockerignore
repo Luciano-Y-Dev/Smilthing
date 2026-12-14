@@ -1,0 +1,10 @@
+.git
+.gitignore
+docs
+**/node_modules
+**/.venv
+**/dist
+**/__pycache__
+**/*.pyc
+**/.env
+Backend-API/media/logos
